@@ -1,0 +1,16 @@
+name: AOUpdate - Prueba de seguridad
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Generar log de prueba
+        run: |
+          echo 'AOUpdate - prueba de mantenimiento #42'
+          echo 'Ejecucion de prueba completada correctamente.'
